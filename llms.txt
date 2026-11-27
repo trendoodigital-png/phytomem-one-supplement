@@ -1,0 +1,30 @@
+# Phytomem One Product Guide
+
+> Independent, affiliate-funded information page about Phytomem One, a plant-based tablet dietary supplement marketed for cognitive wellness, memory and focus. Not the manufacturer or seller. Facts checked 27 November 2026.
+
+## Key facts
+- Form: tablet; seller's FAQ directs one daily with a meal.
+- Bottle size: 30 tablets, roughly a one-month supply.
+- Allergen statement not available in readable text; contains xylitol.
+- No clinical trial of the finished product was found.
+- Sales page uses both 'tablets' and 'capsule'; the bottle states 30 tablets.
+- Listed ingredients: Saffron Extract (Crocus sativus L.); Fucoxanthin (Japanese Sea Kelp); Fucoidan (Japanese Sea Kelp); Oleuropein (Olive Leaf Extract); Berberine HCl; Ceylon Cinnamon Bark (Cinnamomum verum); Corosolic Acid (Banaba Leaf); Kudzu Flower Extract; Morosil (Sicilian Red Orange Extract); Xylitol
+- Package prices shown: 2 Bottles $79/bottle ($9.95 Shipping), 3 Bottles $69/bottle (FREE Shipping), 6 Bottles $49/bottle (FREE Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://phytomem-one-supplement.vercel.app/): overview and product information
+- [Ingredients](https://phytomem-one-supplement.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://phytomem-one-supplement.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://phytomem-one-supplement.vercel.app/#pricing): package options
+- [FAQ](https://phytomem-one-supplement.vercel.app/#faq): 10 questions
+- [Sources](https://phytomem-one-supplement.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://phytomem-one-supplement.vercel.app/privacy-policy/)
+- [Terms of Use](https://phytomem-one-supplement.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://phytomem-one-supplement.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://phytomem-one-supplement.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://phytomem-one-supplement.vercel.app/shipping-policy/)
+- [Refund Policy](https://phytomem-one-supplement.vercel.app/refund-policy/)
